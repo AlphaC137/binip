@@ -29,7 +29,7 @@ A zero-dependency Bash CLI tool for converting between dotted-decimal IP address
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/ip_converter.git
+git clone https://github.com/alphac137/ip_converter.git
 cd ip_converter
 
 # Make executable
